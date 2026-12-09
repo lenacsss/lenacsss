@@ -11,7 +11,7 @@ I work where **deep tech, science and creativity** meet. Ukrainian and Mexican, 
 - 🌎 International market communication
 
 **Things I've built**
-- 🌙 [Moonqo](https://claude.ai/artifact/Gz2CHSHJccMTCbdbT9vuwB): an app that reads the aura of your chats and helps you communicate with clarity and care
+- 🌙 [Moonqo](https://moonqo.vercel.app): an app that reads the aura of your chats and helps you communicate with clarity and care
 - ✍️ [AI prompt kit for comms teams](https://github.com/lenacsss/ai-comms-prompt-kit): tested prompts for press releases, social posts and more
 - 💬 [moonqo-chat-parser](https://github.com/lenacsss/moonqo-chat-parser): parse WhatsApp chats and measure healthy conversation patterns
 
