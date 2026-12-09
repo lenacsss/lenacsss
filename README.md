@@ -19,3 +19,7 @@ I work where **deep tech, science and creativity** meet. Ukrainian and Peruvian,
 [LinkedIn](https://linkedin.com/in/elecsivo) · [Portfolio](https://lenacsss.github.io) · [Profunda by Lena](https://www.instagram.com/profundabylena/)
 
 *Communicate with clarity, connect with care.*
+
+---
+
+*Designed by Elena Cortés, built with AI assistance.*
