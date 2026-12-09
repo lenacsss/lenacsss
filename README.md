@@ -1,14 +1,14 @@
 ### Hi, I'm Lena 🌙
 
-I'm **Elena Cortés**, a communications specialist who makes complex things clear, and builds small tools that help people communicate better.
+I'm **Elena Cortés**, a marketing and communication specialist that has background in machine learning who makes complex things clear, and builds small tools that help people communicate better.
 
-I work where **deep tech, science and creativity** meet. Ukrainian and Peruvian, raised in Los Angeles, based in Amsterdam, and at home in Spanish, English, Russian and Ukrainian.
+I work where **deep tech, science and creativity** meet. Ukrainian and Mexican, raised all over the world and based in Amsterdam, and at home in Spanish, English, Russian and Ukrainian.
 
 **What I do**
 - 🔬 Science and deep tech communication: turning research into stories people understand
 - 🤖 AI tools and workflows for communications teams
 - 📱 Social media, video and creator content
-- 🌎 Spanish and Latin American market communication
+- 🌎 International market communication
 
 **Things I've built**
 - 🌙 [Moonqo](https://claude.ai/artifact/Gz2CHSHJccMTCbdbT9vuwB): an app that reads the aura of your chats and helps you communicate with clarity and care
